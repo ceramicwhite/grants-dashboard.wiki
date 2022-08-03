@@ -6,36 +6,6 @@
 
 ---
 
-</br>
-
-- [Introduction](#introduction)
-  - [Funding Streams & Project Types](#funding-streams--project-types)
-- [Process](/docs/Process.md)
-  - [Project Phases & Associated Payments](/docs/Process.md/#project-phases--associated-payments)
-    - [A. Application Review Phase](/docs/Process.md/#a-application-review-phase)
-    - [B. Onboarding Phase](/docs/Process.md/#b-onboarding-phase)
-    - [C. Milestone Deliverable Phase](/docs/Process.md/#c-milestone-deliverable-phase)
-    - [D. Final Deliverable Phase](/docs/Process.md/#d-final-deliverable-phase)
-  - [Application Review Phase Schedule](/docs/Process.md/#application-review-phase-schedule)
-  - [Payments](/docs/Payments.md)
-    - [Payment Quantity, Milestone Quantity, & Payment Sizing](/docs/Payments.md/#payment-quantity-milestone-quantity--payment-sizing)
-    - [Payment Notes](/docs/Payments.md/#payment-notes)
-- [Project & Project Application Guidelines](/docs/Project-Aplication-Guidelines.md/#project--project-application-guidelines)
-  - [Project Requirements](/docs/Project-Aplication-Guidelines.md/#project-requirements)
-  - [Project Application Expectations](/docs/Project-Aplication-Guidelines.md/#project-application-expectations)
-  - [Project Application Suggestions](/docs/Project-Aplication-Guidelines.md/#project-application-suggestions)
-  - [Project Lead Responsiblities](/docs/Project-Aplication-Guidelines.md/#project-lead-responsiblities)
-- [Funding Stream Details](/docs/Funding-Stream-Details.md/#funding-stream-details)
-  - [Developer Grants](/docs/Funding-Stream-Details.md/#/docs/grant-types.md)
-  - [Community Grants](/docs/Funding-Stream-Details.md/#community-grants)
-  - [Wishlist Grants](/docs/Funding-Stream-Details.md/#wishlist-grants)
-  - [Advanced Support](/docs/Funding-Stream-Details.md/#advanced-support)
-  - [Ecosystem Partner Grants](/docs/Funding-Stream-Details.md/#ecosystem-partner-grants)
-  - [Affiliated Organizations](/docs/Funding-Stream-Details.md/#affiliated-organizations)
-- [Frequently Asked Questions](/docs/Frequently-Asked-Questions.md)
-- [Additional Resources](#additional-resources)
-  - [Stacks Project Launchpad](#stacks-project-launchpad)
-  - [Stacks Community](#stacks-community)
 
 </br>
 
