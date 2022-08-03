@@ -1,211 +1,124 @@
-# __Stacks Compendium__  
- 
-# Getting Started with Stacks
-* [What is Stacks](https://www.stacks.co/learn/introduction)
-* [Technology behind Stacks](https://www.stacks.co/learn/features)
-* [Earn Bitcoin by Stacking STX](https://www.stacks.co/learn/stacking)
-* [Stacks Docs](https://docs.stacks.co/)
-* [Learning Resource](https://www.stacks.co/learn/learning-resources)
+# Stacks Foundation Projects Launchpad<!-- omit in toc -->
 
-## Essential Tools
-* [Web Wallet](https://www.hiro.so/wallet/install-web) by Hiro Systems PBC
-* [Mobile Wallet](https://www.secretkeylabs.com/) by Secret Key Labs
-* [Desktop Wallet](https://www.hiro.so/wallet/install-desktop) by Hiro Systems PBC
-* [How to use a Ledger Device with Desktop Wallet](https://www.hiro.so/questions/how-can-i-use-my-ledger-device-with-stacks-wallet)
-* [Stacks Explorer](https://explorer.stacks.co/?chain=mainnet)
-* [Run a Node](https://github.com/stacks-network/stacks-blockchain-docker)
+<p align="center">
+  <img src="./assets/images/grants_program_header.png" style="width:1300px";>
+</p>
 
-### Stacking
-* [Stacking Information and Statistics](https://stacking.club/)
-* [Community Stacking Pools](https://www.stacks.co/learn/stacking)
-* [Community STX Wallets](https://www.stacks.co/explore/find-a-wallet)
-* [Derive Bitcoin Address using Electrum](https://planbetter.org/payouts)
-* [How to Stack STX by StakingRewards](https://www.stakingrewards.com/journal/how-to-stack-stacks-stx)
-* [Stacking Calculator](https://docs.google.com/spreadsheets/d/1OJ_pFQ8njpsBPYtWV9bXRx_aJejeXIkQwwiZzuWhvZQ/edit#gid=505229599) (Not Maintained)
+---
 
-### Mining
-* [Intro to Mining](https://docs.stacks.co/understand-stacks/mining)
-* [Mining Information and Statistics](https://stxmining.club/)
-* [Guide to Mining](https://docs.stacks.co/start-mining/mainnet)
-* [Mining Bot by Daemon Technologies](https://github.com/Daemon-Technologies/docs)
-* [Daemon Technologies](https://daemontechnologies.co/)
+</br>
 
-### Developer 
-* [Getting Started](https://www.stacks.co/build/get-started)
-* [Stacks Developer Resource Kit](https://stacks.tools/)
-* [Introducing the Hiro Platform](https://www.hiro.so/blog/introducing-the-hiro-platform)
-* [Hiro Systems PBC](https://www.hiro.so/)
-* [Style Guide](https://www.stx.design/)
+- [Introduction](#introduction)
+  - [Funding Streams & Project Types](#funding-streams--project-types)
+- [Process](/docs/process.md)
+  - [Project Phases & Associated Payments](/docs/process.md/#project-phases--associated-payments)
+    - [A. Application Review Phase](/docs/process.md/#a-application-review-phase)
+    - [B. Onboarding Phase](/docs/process.md/#b-onboarding-phase)
+    - [C. Milestone Deliverable Phase](/docs/process.md/#c-milestone-deliverable-phase)
+    - [D. Final Deliverable Phase](/docs/process.md/#d-final-deliverable-phase)
+  - [Application Review Phase Schedule](/docs/process.md/#application-review-phase-schedule)
+  - [Payments](/docs/payments.md)
+    - [Payment Quantity, Milestone Quantity, & Payment Sizing](/docs/payments.md/#payment-quantity-milestone-quantity--payment-sizing)
+    - [Payment Notes](/docs/payments.md/#payment-notes)
+- [Project & Project Application Guidelines](/docs/project-aplication-guidelines.md/#project--project-application-guidelines)
+  - [Project Requirements](/docs/project-aplication-guidelines.md/#project-requirements)
+  - [Project Application Expectations](/docs/project-aplication-guidelines.md/#project-application-expectations)
+  - [Project Application Suggestions](/docs/project-aplication-guidelines.md/#project-application-suggestions)
+  - [Project Lead Responsiblities](/docs/project-aplication-guidelines.md/#project-lead-responsiblities)
+- [Funding Stream Details](/docs/funding-stream-details.md/#funding-stream-details)
+  - [Developer Grants](/docs/funding-stream-details.md/#/docs/grant-types.md)
+  - [Community Grants](/docs/funding-stream-details.md/#community-grants)
+  - [Wishlist Grants](/docs/funding-stream-details.md/#wishlist-grants)
+  - [Advanced Support](/docs/funding-stream-details.md/#advanced-support)
+  - [Ecosystem Partner Grants](/docs/funding-stream-details.md/#ecosystem-partner-grants)
+  - [Affiliated Organizations](/docs/funding-stream-details.md/#affiliated-organizations)
+- [Frequently Asked Questions](/docs/faq.md)
+- [Additional Resources](#additional-resources)
+  - [Stacks Project Launchpad](#stacks-project-launchpad)
+  - [Stacks Community](#stacks-community)
 
-#### Clarity  
-* [Clarity Language](https://clarity-lang.org/d) - Decidable and interpreted smart contract language supported by Stacks, Hiro, and Algorand
-* [Clarity Universe](https://stacks.org/clarity-universe) - A Learning Portal
-* [Clarinet](https://www.hiro.so/blog/clarinet-taking-clarity-development-next-level?utm_source=reddit) - Taking Clarity Development to the Next Level
+</br>
 
-#### Videos
-* [Clarity 101](https://youtu.be/lXJutQqDq3w) - Learn the basics of Clarity's design principles
-* [Developer Registry 101](https://www.crowdcast.io/e/clarity-program) - Learn how to build a Clarity smart contract from scratch
-* [How Clarity Prevents Common Smart Contract Vulnerabilities](https://www.youtube.com/watch?v=VYXhrwPsBws) - Explanation of Clarity's security princples
+## Introduction
 
-#### Tools
-* [Clarinet](https://github.com/hirosystems/clarinet) - Clarity runtime packaged as a CLI, facilitates development and testing of Clarity smart contracts
-* [Clarigen](https://github.com/obylabs/clarigen) - A tool for writing TypeScript code that interacts with Clarity smart contracts
-* [clarity.tools](https://clarity.tools/) - In-browser Clarity REPL
-* [search-clarity.dev](https://search-clarity.dev/) - An application for searching for deployed Clarity contracts
-* [Web IDE](https://github.com/friedger/clarity-js-sdk/blob/feature/web-ide/packages/clarity-tutorials/README-web-ide.md)
-* [Sandbox Explorer](https://explorer.stacks.co/sandbox/contract-call?chain=mainnet)
-* [VSCode Clarity Language Server Protocol](https://marketplace.visualstudio.com/items?itemName=HiroSystems.clarity-lsp)
-* [Stacks Github](https://github.com/stacks-network)
-* [Hiro's Github](https://github.com/hirosystems)
+As part of our commitment to promoting a user-owned internet, The Stacks Foundation provides support for a comprehensive set of project types through a range of Funding Streams focused on funding software development and research efforts related to [Stacks](https://stacks.co) and [Bitcoin](https://bitcoin.org/bitcoin.pdf). Anyone is welcome to submit a project application. Projects funded through our programs are broad in scope, but our focus lies on strong **technical** projects that _add immediate and widespread value_ to the Stacks ecosystem. Projects are supported through grants, residencies, and other means of funding. Each Project Type belongs to a specific Funding Streams.
 
-##### CLI
-* [@stacks/cli](https://github.com/stacks-network/stacks.js/tree/master/packages/cli) - Command line interface for interacting with auth, storage, and transactions
+</br>
 
-##### Libraries
-* [uint256](https://github.com/KStasi/clarity-uint256-lib) - A library for converting values into 256-bits
-* [clarity-bitcoin](https://github.com/jcnelson/clarity-bitcoin) - A library to verify Bitcoin transactions
+## Funding Streams & Project Types
 
-##### Frontend Libraries
-* [Stacks.js](https://github.com/stacks-network/stacks.js) - Monorepo for JavaScript libraries for interacting with the Stacks blockchain
+| FUNDING STREAMS              | PROJECT TYPE                        |                                                                         DETAILS |
+| ---------------------------- | :---------------------------------- | ------------------------------------------------------------------------------: |
+| **Developer Grants**         |                                     |
+|                              | Open Source Starter Grant           |           [details](/docs/funding-stream-details.md/#open-source-starter-grant) |
+|                              | Open Source Builder Grant           |           [details](/docs/funding-stream-details.md/#open-source-builder-grant) |
+| **Community Grants**         |                                     |                                                                                 |
+|                              | Stacks Community Builder Grant      |      [details](/docs/funding-stream-details.md/#stacks-community-builder-grant) |
+|                              | Stacks Education Grant              |              [details](/docs/funding-stream-details.md/#stacks-education-grant) |
+|                              | Stacks Event Grant                  |                  [details](/docs/funding-stream-details.md/#stacks-event-grant) |
+|                              | Stacks Chapter Grant (by Region)    |      [details](/docs/funding-stream-details.md/#stacks-chapter-grant-by-region) |
+| **Wishlist Grants**          |                                     |                                                                                 |
+|                              | Wishlist Grants                     |                     [details](/docs/funding-stream-details.md/#wishlist-grants) |
+| **Advanced Support**         |                                     |                                                                                 |
+|                              | Stacks Foundation Resident Program  |  [details](/docs/funding-stream-details.md/#stacks-foundation-resident-program) |
+|                              | Stacks Foundation Direct Investment | [details](/docs/funding-stream-details.md/#stacks-foundation-direct-investment) |
+| **Ecosystem Partner Grants** |                                     |                                                                                 |
+|                              | ALEX (DeFi) Grant                   |                     [details](/docs/funding-stream-details.md/#alex-defi-grant) |
+| **Affiliated Organizations** |                                     |                                                                                 |
+|                              | Stacks Web3 Startup Lab             |             [details](/docs/funding-stream-details.md/#stacks-web3-startup-lab) |
+|                              | Stacks Accelerator                  |                  [details](/docs/funding-stream-details.md/#stacks-accelerator) |
+|                              |                                     |
 
-##### Storage
-* [CompassDB](https://github.com/eder-ai/compass-db) - A library for managing advanced collections in Gaia storage
-* [lens-file-source](https://gitlab.com/MyLens/lens-file-source) - File storage abstraction through mechanisms like caching, transactions, and JSON map aggregation for Gaia
-* [GaiaDown](https://github.com/AcidLeroy/gaiadown-ts) - Gaia storage backend for LevelUp
+</br>
 
-#### Contracts
-* [Catamaran Swaps](https://www.catamaranswaps.org/posts/what-is-it/) - BTC Trustless swaps with Digital Assets on Stacks Chain
-* [Boombox NFTs](https://app.sigle.io/friedger.id/q-UHdutKP7wxrQm72QtUy) - Fixed Income NFTs
-* [ClarityDAO](https://github.com/friedger/clarity-dao) - A conversion of Moloch DAO in Clarity
-* [NFT Marketplace](https://github.com/friedger/clarity-marketplace/blob/master/contracts/market.clar) - Clarity smart contract for a marketplace of tradable assets
-* [StackStarter](https://github.com/MarvinJanssen/stackstarter/blob/master/contracts/stackstarter.clar) - Clarity smart contract for crowdfunding
-* [Lightning Swaps](https://github.com/pseudozach/lnstxbridge) - Fraud-proof swaps using Lightning Network
-* [STX Oracle](https://github.com/pseudozach/stxoracle) - Oracle for Stacks
-* [Election Voting](https://github.com/elbaruni/clarity-election/blob/master/contracts/election.clar) - Basic voting for candidates using Clarity
-* [Arkadiko](https://github.com/arkadiko-dao/arkadiko) - A collection of Clarity contracts that implement a DeFi ecosystem
+<b>Visit the [Grants Process Page](/docs/process.md) for next steps towards applying for a grant</b>
 
-## Stacks Foundation
-* [Foundation Website](https://stacks.org)   
-* [Grants](https://stacks.org/grants)   
-* [Foundations Genisis](https://stacks.org/hello-stacks-foundation)
-* [What the Stacks Foundation Focuses On and Why](https://stacks.org/stacks-foundation-focus)
-* [Evangelist Program](https://community.stacks.org/evangelists# involved)
-* [Forum](https://forum.stacks.org/)
-* [Twitter](https://twitter.com/stacks)
-* [Youtube](https://www.youtube.com/c/Blockstack/videos)
+</br>
 
-## Accelerator
-* [Accelerator Program](https://stacks.ac/# progam)
-* [Intro to STX and Stacks Accelerator (YT)](https://www.youtube.com/watch?v=2nXmltkYYf0) 
-* [Cohort 1 Teams](https://stacks.ac/teams)
-* [Jobs](https://app.hirevibes.io/stacks)
-* [Stacks Launches $4M Accelerator by Coindesk](https://www.coindesk.com/stacks-launches-4m-accelerator-to-fund-tech-teams-building-apps-on-bitcoin)
+## Additional Resources
 
-## From the Community  
-* [Apps](https://www.app.co/)
-* [Stx.fans - Collection of links for Stacks](https://stx.fan/)
-* [Stacks Blockchain Data](https://www.stxstats.co/)
+<img src="./assets/images/stacks-launchpad.png?s=50" width="250">
 
-### Social
-* [Discord 💬](https://discord.gg/YWa8BmKqvR)
-* [Events](https://stacks.org/# events)
-* [Stacks Town Halls](https://www.crowdcast.io/community3477# )
-* [Community Info](https://community.stacks.org/)
-* [Find a Stacks Chapter](https://community.stacks.org/groups)
-* [Podcasts](https://podcast.stacks.co/podcast/episodes)
+- [Discussion Forums](https://github.com/stacksgov/grants-dashboard/discussions)
+- [Grants Kanban Board](https://github.com/stacksgov/grants-dashboard/projects/1)
+- [STX Converter]()
+- [Data Exporter]()
 
-### Community Blogs
-* [Foundation](https://blog.stacks.co/)
-* [Hiro Systems](https://www.hiro.so/blog)
-* [Daemon Technologies](https://daemontechnologies.co/blog)
-* [Freehold Blog](https://www.joinfreehold.com/blog)
-* [Stacks 2.0 Launch](https://stacks2.com/about# mission) 
+</br>
 
-# Learn about Stacks
-* [What Kind of Blockchain is Stacks?](https://stacks.org/stacks-blockchain) by Jude Nelson
-* [Stacks Papers](https://www.hiro.so/papers)
-* [Stacks Whitepaper & Token Economics](https://cloudflare-ipfs.com/ipfs/QmaGgiVHymeDjAc3aF1AwyhiFFwN97pme5m536cHT4FsAW)
-* [Stacks Technical Specifications](https://docs.stacks.co/understand-stacks/technical-specs)
+### Stacks Community
 
-## Why Consensus with Bitcoin?
-* [It's the Settlement Assurance Stupid](https://medium.com/@nic__carter/its-the-settlement-assurances-stupid-5dcd1c3f4e41) by Nic Carter
-* [Bitcoin Network Effect](http://blog.eladgil.com/2017/12/bitcoin-network-effects_11.html) by Elad Gil
+</br>
 
-## DeFi and Bitcoin
-* [Building on Bitcoin: Basic Project Comparison](https://www.hiro.so/blog/building-on-bitcoin-project-comparison) by Gina Abrams
-* [Stacks | Bitcoin DeFi and Smart Contracts](https://danheld.substack.com/p/bitcoin-defi-stacks-explained) by Dan Held
-* [Building On Top Of Bitcoin May Not Be As Popular As Ethereum](https://www.benzinga.com/markets/cryptocurrency/21/06/21600974/exclusive-building-on-top-of-bitcoin-may-not-be-as-popular-as-ethereum-other-blockchains-b) by Benzinga
+| <img src="./assets/images/web.png?s=50" width="50"> | <img src="./assets/images/discord.png?s=50" width="50"> | <img src="./assets/images/twitter.png?s=50" width="50"> | <img src="./assets/images/blog.png?s=50" width="50"> |
+| :-------------------------------------------------: | :-----------------------------------------------------: | :-----------------------------------------------------: | :--------------------------------------------------: |
+|           [Stacks.co](https://stacks.co)            |        [Discord](https://discord.gg/5usXsXSUAK)         |          [Twitter](https://twitter.com/Stacks)          |           [Blog](https://stacks.org/blog)            |
 
-## Proof of Transfer
-* [PoX Explained](https://docs.stacks.co/understand-stacks/proof-of-transfer)
-* [Proof of Transfer Whitepaper Reading with Muneeb Ali](https://www.youtube.com/watch?v=NY_eUrIcWOY&t=3s) - Overview of the Proof of Transfer (PoX) Whitepaper from the author(Video) 
-* [PoX Whitepaper](https://cloudflare-ipfs.com/ipfs/QmSfM81Lg2bhoTaSStszsfRzWPKi3kDxS84vkivV8yXcBQ)
+| <img src="./assets/images/telegram.png?s=50" width="50"> | <img src="./assets/images/reddit.png?s=50" width="50"> | <img src="./assets/images/youtube-play.png?s=50" width="50"> | <img src="./assets/images/calendar.png?s=50" width="50"> |
+| :------------------------------------------------------: | :----------------------------------------------------: | :----------------------------------------------------------: | :------------------------------------------------------: |
+|        [Telegram](https://t.me/BlockstackUpdate)         |      [ Reddit](https://www.reddit.com/r/stacks/)       |       [YouTube](https://www.youtube.com/c/Blockstack)        | [Calendar](https://community.stacks.org/events#calendar) |
 
-## Stacks Journey to Decentralization
-* [The Beginning](https://blog.blockstack.org/a-path-to-decentralization/)
-* [Next Steps](https://blog.blockstack.org/the-stacks-ecosystem-next-steps-on-the-path-to-decentralization/)
-* [100M STX Contributed to Stacks Foundation](https://blog.blockstack.org/blockstack-pbc-stacks-foundation-contribution/)
-* [Non-Security Update of STX](https://blog.blockstack.org/stacks-cryptocurrency-expected-to-reach-non-security-status-in-the-united-states/)
-* [STX no longer a US Security](https://blog.blockstack.org/stacks-cryptocurrency-securities-filing/)
-* [Hiro Files Final Annual Report with the SEC](https://www.hiro.so/blog/hiro-files-final-annual-report-with-the-sec)
+- [Stacks Github](https://github.com/stacks-network)
+- [Community Telegram](https://t.me/StacksChat)
+- [Stacks Youtube](https://www.youtube.com/c/Blockstack)
 
-## Clarity Language 
-* [The Most Common Smart Contract Vulnerabilities And How Clarity is Designed to Prevent Them](https://blog.blockstack.org/bringing-clarity-to-8-dangerous-smart-contract-vulnerabilities/)
-* [There's Nowhere to Hide with Clarity](https://hiro.so/blog/theres-nowhere-to-hide-with-clarity)
-* [Clarity Blog Posts by Hiro](https://www.hiro.so/blog-categories/clarity) 
+</br>
 
-## Governance
-* [Forum](https://forum.stacks.org/c/Working-Groups/governance/46)
-* [Github](https://github.com/stacksgov/updates)
-* [Youtube](https://www.youtube.com/channel/UCirhluDUpSPVMZQn210HETg/featured)
+<img src="./assets/images/stacks-governance.png?s=50" width="250">
 
-## Mining on Stacks  
-* [First 1,000 Blocks](https://daemontechnologies.co/first-1000-blocks) by Xan Ditkoff
-* [First 5,000 Blocks](https://daemontechnologies.co/first-5000-blocks) by Xan Ditkoff
-* [First 10,000 Blocks: Mining Rewards Update](https://daemontechnologies.co/mining-rewards-update) by Xan Ditkoff
-* [Secure for 16,000 Blocks](https://daemontechnologies.co/mining-security) by Xan Ditkoff
-* [A Guide to Mining](https://docs.stacks.co/understand-stacks/mining)
+- [Stacks Governance Resources](https://github.com/stacksgov/resources#stacks-governance---resources)
+- [Stacks Improvment Proposals](b.com/stacksgov/sips#stacks-improvement-proposals-sips)
+- [Stacks Residence Program](https://github.com/stacksgov/residence-program)
 
-## Microblocks
-* [Microblocks Reduce Transaction Processing Times to Seconds](https://www.hiro.so/blog/microblocks-reduce-transaction-processing-times)
-* [Microblocks Documentation](https://docs.stacks.co/understand-stacks/microblocks)
+<img src="./assets/images/stacks-foundation.png?s=50" width="250">
+  
+  - [Stacks.org](https://stacks.org/)
+  - [Stacks Foundation Blog](https://stacks.org/blog)
+  - [Stacks Foundation Twitter](https://twitter.com/StacksOrg)
 
-## Stacks Improvement Proposals
-* [How To Get Invovled](https://github.com/stacksgov/sips# how-to-get-involved)
+<img src="https://github.com/Ceramicwhite/grants-dashboard/tree/docs/assets/images/stacks-accelerator.png?s=50" width="250">
 
-### SIPs in the Process of Being Activated
-
-
-### Ratified SIPs
-* [SIP-000](https://github.com/stacksgov/sips/blob/main/sips/sip-000/sip-000-stacks-improvement-proposal-process.md) - Stacks Improvement Proposal Proccess
-* [SIP-001](https://github.com/stacksgov/sips/blob/main/sips/sip-001/sip-001-burn-election.md) - Burn Election
-* [SIP-002](https://github.com/stacksgov/sips/blob/main/sips/sip-002/sip-002-smart-contract-language.md) - The Clarity Smart Contract Language
-* [SIP-003](https://github.com/stacksgov/sips/blob/main/sips/sip-003/sip-003-peer-network.md) - Stacks P2P Network
-* [SIP-004](https://github.com/stacksgov/sips/blob/main/sips/sip-004/sip-004-materialized-view.md) - Cryptographic Commitment to Materialized Views
-* [SIP-005](https://github.com/stacksgov/sips/blob/main/sips/sip-005/sip-005-blocks-and-transactions.md) - Blocks, Transactions, and Accounts
-* [SIP-006](https://github.com/stacksgov/sips/blob/main/sips/sip-006/sip-006-runtime-cost-assessment.md) - Clarity Execution Cost Assessment
-* [SIP-007](https://github.com/stacksgov/sips/blob/main/sips/sip-007/sip-007-stacking-consensus.md) - Stacking Consensus
-* [SIP-008](https://github.com/stacksgov/sips/blob/main/sips/sip-008/sip-008-analysis-cost-assessment.md) - Clarity Parsing and Analysis Cost Assessment
-* [SIP-009](https://github.com/stacksgov/sips/blob/main/sips/sip-009/sip-009-nft-standard.md) - Standard Trait Definition for Non-Fungible Tokens
-* [SIP-010](https://github.com/stacksgov/sips/blob/hstove-feat/sip-10-ft/sips/sip-010/sip-010-fungible-token-standard.md) - Standard Trait Definition for Fungible Tokens
-* [SIP-012](https://github.com/stacksgov/sips/sip-012) - Burn Height Selection for a Network Upgrade to Introduce New Cost-Limits
-
-## Protocols
-* [Blockstack: A Global Naming and Storage System
-Secured by Blockchains](https://www.usenix.org/system/files/conference/atc16/atc16_paper-ali.pdf)
-
-### Blockchain Naming Service
-* [Getting Started With On-Chain Usernames on Stacks](https://www.hiro.so/blog/getting-started-on-chain-usernames-stacks?utm_source=reddit)
-* [Bind Stacks Usernames to off-chain state](https://docs.stacks.co/build-apps/references/bns)
-* [Web Bridge](https://btc.us/web-bridge)
-
-### Gaia
-* [Decentralized storage architecture for off-chain data](https://docs.stacks.co/build-apps/references/gaia#user-control-or-how-is-gaia-decentralized)
-
-# Related Entities
-* [Stacks Foundation](https://stacks.org/) - Supporting the mission of a user owned internet through Stacks-related governance, research and development, education, and grants
-* [Hiro (formerly Blockstack)](https://www.hiro.so/) - Developing tools for Stacks to create the user-owned internet on Bitcoin
-* [Freehold](https://joinfreehold.com/) - Empowering growth of community builders as founders and adding utility to hodling
-* [Daemon Technologies](https://daemontechnologies.co/) - Building technology around under served opportunities in the Stacks ecosystem
-* [New Internet Labs](https://newinternetlabs.com/) - Building a browser for the new internet. Built on Bitcoin
-* [Secret Key Labs](https://www.secretkeylabs.com/) - Working with the Stacks community on improvements that would benefit all Stacks holders
+https://github.com/Ceramicwhite/grants-dashboard
+- [Stacks Ventures](https://stacksventures.io/)
+- [Stacks Accelerator](https://stacks.ac/)
+- [Stacks Web3 Startup Lab]()
