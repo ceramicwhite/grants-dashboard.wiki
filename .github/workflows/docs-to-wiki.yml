@@ -3,4 +3,4 @@
   defaultBranch: docs
   convertRootReadmeToHomePage: true
   useHeaderForWikiName: true
-  rootDocsFolder: /docs/
+  rootDocsFolder: ./docs/
