@@ -13,7 +13,7 @@ Additionally, it must fulfill the following requirements:
 - Individuals and teams must finish one project before applying for another one.
 - Lastly, we do not fund projects that actively encourage gambling, illicit trade, money laundering or criminal activities in general.
 
-In addition to the information provided on your application, note that your project will need to comply with our [Guidelines for Milestone Deliverables](docs__docs__milestone-deliverables-guidelines). In particular, we require all projects to create documentation that explains how their project works. At a minimum, _written_ documentation is required for funding. Tutorials or videos are also helpful for new users to understand how to use your product.
+In addition to the information provided on your application, note that your project will need to comply with our [Guidelines for Milestone Deliverables](docs__milestone-deliverables-guidelines). In particular, we require all projects to create documentation that explains how their project works. At a minimum, _written_ documentation is required for funding. Tutorials or videos are also helpful for new users to understand how to use your product.
 
 Finally, we take licensing and the right of all teams in and outside the ecosystem to be recognised for their work very seriously. Using others' work with no attribution or indication that this was not your own work as part of a milestone delivery **will lead to immediate termination**. Please reach out to us before submitting if you have any doubts on how to comply with a specific license and we'll be happy to help.
 
@@ -31,7 +31,7 @@ We expect all applications to:
 
 Things we encourage:
 
-- **DO** : Educate yourself on the process. Before submitting your application:
+- **DO** : Educate yourself on the Project-Phases--Associated-Payments. Before submitting your application:
   - Read this document in its entirety.
   - Study project applications with a similar mission in the Program Applications Github repo.
   - Build a relationship with the Stacks community on the Stacks Discord server.

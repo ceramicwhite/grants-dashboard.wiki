@@ -1,11 +1,11 @@
 
-- [Project Phases & Associated Payments](#project-phases--associated-payments)
+- [Project Phases & Associated Payments](#project-phases--associated-Payments)
   - [A. Application Review Phase](#a-application-review-phase)
   - [B. Onboarding Phase](#b-onboarding-phase)
   - [C .Milestone Deliverable Phase](#c-milestone-deliverable-phase)
   - [D. Final Deliverable Phase](#d-final-deliverable-phase)
 - [Application Review Phase Schedule](#application-review-phase-schedule)
-- [Payments](#payments)
+- [Payments](#Payments)
   - [Payment Quantity, Milestone Quantity, & Payment Sizing](#payment-quantity-milestone-quantity--payment-sizing)
   - [Payment Notes](#payment-notes)
 
@@ -22,7 +22,7 @@ The Application Review Phase consists of the following steps:
 - Receive informal feedback received from the community on your application via comments on your Github issue.
 - Revise your application based on the feedback you receive.
 - Wait for the formal review and determinations for your funding round to be announced.
-  > For additional details, see [Application Review Phase Schedule](docs____docs__application-review-phase-schedule)
+  > For additional details, see [Application Review Phase Schedule](__docs__application-review-phase-schedule)
 
 </br>
 
@@ -34,7 +34,7 @@ The Onboarding Phase consists of the following steps:
 - Project Lead (aka appicant) signs contract and a representative from the Stacks Foundation countersigns contract.
 - Initial Payment disbursed at the conclusion of the Onboarding Phase.
 - Begin work on your project.
-- In total, this process will take 1-3 weeks.
+- In total, this Project-Phases--Associated-Payments will take 1-3 weeks.
 
 </br>
 
@@ -45,7 +45,7 @@ Depending on the size of your project budget you may either skip this step, or r
 - Post a link to the completed work and request a review by commenting on your Github issue.
 - Allow the Stacks community an opportunity to review and comment on your work verifying it is done as outlined in the project application.
 - Once it is determined the work matches the approved project application your Milestone Payment will be disbursed.
-- In total, this process will take 1-3 weeks.
+- In total, this Project-Phases--Associated-Payments will take 1-3 weeks.
 
 </br>
 
@@ -82,7 +82,7 @@ Please note:
 
 <br/>
 
-_Applications for projects **under $25k** take between 4-7 weeks to process._
+_Applications for projects **under $25k** take between 4-7 weeks to Project-Phases--Associated-Payments._
 <br/>
 | **<$25k Groups** | **A** Date | **B** Date | **C** Date | **D** Date |
 | :--: | :--:| :--:| :--:| :--:|
@@ -100,7 +100,7 @@ _Applications for projects **under $25k** take between 4-7 weeks to process._
 
 <br/>
 
-_Applications for projects **over $25k** take between 6-9 weeks to process._
+_Applications for projects **over $25k** take between 6-9 weeks to Project-Phases--Associated-Payments._
 
 | **>$25k Groups** | **A** Date | **B** Date | **C** Date | **D** Date |
 | :--------------: | :--------: | :--------: | :--------: | :--------: |
@@ -119,7 +119,7 @@ _Applications for projects **over $25k** take between 6-9 weeks to process._
 
 ### Payment Quantity, Milestone Quantity, & Payment Sizing
 
-| **PROJECT BUDGET**                                 | **NUMBER OF PAYMENTS** | **NUMBER OF MILESTONES** | **% OF BUDGET PER PAYMENT** |
+| **PROJECT BUDGET**                                 | **NUMBER OF Payments** | **NUMBER OF MILESTONES** | **% OF BUDGET PER PAYMENT** |
 | :------------------------------------------------- | :--------------------: | :----------------------: | --------------------------: |
 | $0 to $9,999                                       |           2            |            0             |                         50% |
 | $10k to $24,999                                    |           3            |            1             |                       33.3% |
@@ -133,16 +133,16 @@ _Applications for projects **over $25k** take between 6-9 weeks to process._
 
 ### Payment Notes
 
-1. Please note that while the total project budget is requested for in U.S. Dollars (USD) all payments are made in Stacks (STX).
-2. The quantity of STX disbursed with each payment is calculated using a 7-day trailing average from the time each payment is approved. Quantities can be confirmed [here](https://github.com/Ceramicwhite/grants-dashboard/blob//link)
-3. All payments are disbursed at the successful **conclusion** of each project phase, as outlined [here](https://github.com/Ceramicwhite/grants-dashboard/blob//link).
-4. All payments will be disbursed within 20 days of each successfully completed project phase.
+1. Please note that while the total project budget is requested for in U.S. Dollars (USD) all Payments are made in Stacks (STX).
+2. The quantity of STX disbursed with each payment is calculated using a 7-day trailing average from the time each payment is approved. Quantities can be confirmed [here](https://github.com/Ceramicwhite/grants-dashboard/blob//docs/link)
+3. All Payments are disbursed at the successful **conclusion** of each project phase, as outlined [here](https://github.com/Ceramicwhite/grants-dashboard/blob//docs/link).
+4. All Payments will be disbursed within 20 days of each successfully completed project phase.
 
 </br>
 
-> If you have questions regarding the Process please ask on the [Discussion Board](https://github.com/stacksgov/Stacks-Project-Launchpad/discussions).
+> If you have questions regarding the Project-Phases--Associated-Payments please ask on the [Discussion Board](https://github.com/stacksgov/Stacks-Project-Launchpad/discussions).
 >
-> If you are having a difficult time visualizing the Process we encourage you to visit the [Projects Kanban Board](#projects-kanban-board).
+> If you are having a difficult time visualizing the Project-Phases--Associated-Payments we encourage you to visit the [Projects Kanban Board](#projects-kanban-board).
 >
 > If you have questions about a specific project idea, submit an application. This is the best way to get feedback.
 >
