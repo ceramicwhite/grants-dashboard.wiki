@@ -1,0 +1,18 @@
+name: Documentation
+
+on: [push]
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+     - name: github-docs-to-wiki
+      uses: cmbrose/github-docs-to-wiki@v0.24
+      with:
+          defaultBranch: "docs"
+          rootDocsFolder: "docs"
+          convertRootReadmeToHomePage: "true"
+          useHeaderForWikiName: "true"
+        env:
+          GH_PERSONAL_ACCESS_TOKEN: ${{ secrets.GH_PERSONAL_ACCESS_TOKEN }}
