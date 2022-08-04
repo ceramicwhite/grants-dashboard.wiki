@@ -21,8 +21,8 @@
 
 ---
 
-- [Review Project-Phases--Associated-Payments](#review-Project-Phases--Associated-Payments)
-  - [How long does the grant review Project-Phases--Associated-Payments usually take?](#how-long-does-the-grant-review-Project-Phases--Associated-Payments-usually-take)
+- [Review Process](#review-process)
+  - [How long does the grant review process usually take?](#how-long-does-the-grant-review-process-usually-take)
   - [Is there a general set of review criteria?](#is-there-a-general-set-of-review-criteria)
   - [Why are other grant applications receiving feedback and/or approval before mine?](#why-are-other-grant-applications-receiving-feedback-andor-approval-before-mine)
   - [My Application was rejected. Do you have any recommendations on where to go from here?](#my-application-was-rejected-do-you-have-any-recommendations-on-where-to-go-from-here)
@@ -31,7 +31,7 @@
 
 ---
 
-- [Funding & Payments](#funding--Payments)
+- [Funding & Payments](#funding--payments)
   - [Can I get an upfront payment?](#can-i-get-an-upfront-payment)
   - [How are the value of STX tokens paid out in exchange for grant funding calculated?](#how-are-the-value-of-stx-tokens-paid-out-in-exchange-for-grant-funding-calculated)
   - [Can I request payment in a token or fiat currency other than STX?](#can-i-request-payment-in-a-token-or-fiat-currency-other-than-stx)
@@ -65,13 +65,13 @@
 
 ### Does a project need to be open-source to receive grant funding?
 
-All code produced as part of a grant must be open-source as explained in the [Project Requirements](https://github.com/Ceramicwhite/grants-dashboard/blob//docs//docs/Project--Project-Application-Guidelines.md/#project-requirements) section. It must also not rely on closed-source software for full functionality.
+All code produced as part of a grant must be open-source as explained in the [Project Requirements](https://github.com/Ceramicwhite/grants-dashboard/blob///docs/Project-Aplication-Guidelines.md/#project-requirements) section. It must also not rely on closed-source software for full functionality.
 
 > We prefer [Apache 2.0](https://www.apache.org/licenses/LICENSE-2.0.html), but [GPLv3](https://www.gnu.org/licenses/gpl-3.0.en.html[), [MIT](https://mit-license.org/) or Unlicensed are also acceptable.
 
 ### Is there a typical funding range for a certain level of grant type?
 
-Please refer to [Grant Types](__docs__Grant-Types) for information concerning the funding range for different grant tracks.
+Please refer to [Grant Types](docs____Grant-Types) for information concerning the funding range for different grant tracks.
 
 ### Can I list the Stacks Foundation as a partner?
 
@@ -87,7 +87,7 @@ Clarity contracts are human readable by design. The Stacks community and the Gra
 
 ### One of your grantees is using my code without respecting the terms of its license.
 
-Please email the Grants Team with all relevant information at [grants@stacks.org](https://github.com/Ceramicwhite/grants-dashboard/blob//docs/mailto:grants@stacks.org)
+Please email the Grants Team with all relevant information at [grants@stacks.org](https://github.com/Ceramicwhite/grants-dashboard/blob//mailto:grants@stacks.org)
 
 ### Does the Grants Team still host an office hours call?
 
@@ -111,11 +111,11 @@ If one of the team members is part of another team that has been awarded a grant
 
 ### If you prefer to remain anonymous are you still able to be awarded a grant?
 
-No, all grantees must go through a Know-Your-Customer onboarding Project-Phases--Associated-Payments on [Passbase](https://passbase.com/) to receive funding. If the project lead or solo grantee is unable to submit suitable documents, the grant will be declined.
+No, all grantees must go through a Know-Your-Customer onboarding process on [Passbase](https://passbase.com/) to receive funding. If the project lead or solo grantee is unable to submit suitable documents, the grant will be declined.
 
 ### Can I submit a grant for an event sponsorship?
 
-We accept applications for putting on Stacks related events. Specifically for sponsorships of events. Please reach out to the events team first: [events@stacks.org](https://github.com/Ceramicwhite/grants-dashboard/blob//docs/mailto:events@stacks.org).
+We accept applications for putting on Stacks related events. Specifically for sponsorships of events. Please reach out to the events team first: [events@stacks.org](https://github.com/Ceramicwhite/grants-dashboard/blob//mailto:events@stacks.org).
 
 ### Can I submit a grant to fund my NFT project development?
 
@@ -127,19 +127,19 @@ Unless expressly agreed otherwise in writing by the Foundation, the grantee shal
 
 </br>
 
-## Review Project-Phases--Associated-Payments
+## Review Process
 
-### How long does the grant review Project-Phases--Associated-Payments usually take?
+### How long does the grant review process usually take?
 
-Please refer to [Application Review Phase Schedule](https://github.com/Ceramicwhite/grants-dashboard/blob//docs/./Project-Phases--Associated-Payments/#application-review-phase-schedule) for an up-to-date schedule of when application review will take place.
+Please refer to [Application Review Phase Schedule](https://github.com/Ceramicwhite/grants-dashboard/blob//./Process/#application-review-phase-schedule) for an up-to-date schedule of when application review will take place.
 
 ### Is there a general set of review criteria?
 
-Please consult the [Project Application Expectations](https://github.com/Ceramicwhite/grants-dashboard/blob//docs/./Project--Project-Application-Guidelines/#project-application-expectations) section.
+Please consult the [Project Application Expectations](https://github.com/Ceramicwhite/grants-dashboard/blob//./Project-Aplication-Guidelines/#project-application-expectations) section.
 
 ### Why are other grant applications receiving feedback and/or approval before mine?
 
-Feedback and review are based on the grant track and amount requested. The application review Project-Phases--Associated-Payments is irrespective of the order in which they were received.
+Feedback and review are based on the grant track and amount requested. The application review process is irrespective of the order in which they were received.
 
 ### My Application was rejected. Do you have any recommendations on where to go from here?
 
@@ -172,7 +172,7 @@ Sorry, the Grants Program only funds grants in STX tokens.
 
 ### Once I’ve finished onboarding, how long does it take to receive my first payment?
 
-The tip-off payment and any subsequent milestone Payments can take up to 21 days, as explained in the contract. Day 1 begins once onboarding is complete for tip-off payment and milestone payment Project-Phases--Associated-Paymentsing begins upon approval of milestone deliverables.
+The tip-off payment and any subsequent milestone payments can take up to 21 days, as explained in the contract. Day 1 begins once onboarding is complete for tip-off payment and milestone payment processing begins upon approval of milestone deliverables.
 
 <!---### Some Level 2 Builder Grants are subject to a portion of the funding being issued as a convertible note, what does that mean?
 
@@ -188,7 +188,7 @@ The STX funds can be sent to either a self-custodied wallet or to an exchange. <
 
 ### Can I change wallet addresses after I have finished onboarding?
 
-Only in rare cases where the grantee has lost access to the address specified on their application, will we work with them to change the address we hold on file. Please reach out to the [Payments Team](https://github.com/Ceramicwhite/grants-dashboard/blob//docs/mailto:Payments@stacks.org) about changing your address prior to submitting your next milestone deliverable.
+Only in rare cases where the grantee has lost access to the address specified on their application, will we work with them to change the address we hold on file. Please reach out to the [Payments Team](https://github.com/Ceramicwhite/grants-dashboard/blob//mailto:payments@stacks.org) about changing your address prior to submitting your next milestone deliverable.
 
 ### The address I listed on my application was wrong and I did not receive my funds, can the Grants Team recover the STX for me and/or replace it?
 
@@ -204,7 +204,7 @@ Unfortunately, once the payment has been sent, there is nothing we can do, as th
 
 ### Can I change the scope of my project after the application has been approved?
 
-Before revising the scope of your project or the requirements set out in the application, you must submit a request via the comment section below your application issue on GitHub. Any such changes will be subject to reevaluation by the committee under the same conditions as the initial application review Project-Phases--Associated-Payments.
+Before revising the scope of your project or the requirements set out in the application, you must submit a request via the comment section below your application issue on GitHub. Any such changes will be subject to reevaluation by the committee under the same conditions as the initial application review process.
 
 ### My next milestone/deliverables have changed, what should I do?
 
