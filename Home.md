@@ -1,7 +1,7 @@
 # Stacks Foundation Projects Launchpad
 
 <p align="center">
-  <img src="/assets/images/grants_program_header.png" style="width:1300px";>
+  <img src="/docs/assets/images/grants_program_header.png" style="width:1300px";>
 </p>
 
 ---
@@ -106,7 +106,7 @@ As part of our commitment to promoting a user-owned internet, The Stacks Foundat
 <img src="./docs/assets/images/stacks-governance.png?s=50" width="250">
 
 - [Stacks Governance Resources](https://github.com/stacksgov/resources#stacks-governance---resources)
-- [Stacks Improvment Proposals](https://github.com/Ceramicwhite/grants-dashboard/blob/docs/b.com/stacksgov/sips#stacks-improvement-proposals-sips)
+- [Stacks Improvment Proposals](https://github.com/Ceramicwhite/grants-dashboard/blob//b.com/stacksgov/sips#stacks-improvement-proposals-sips)
 - [Stacks Residence Program](https://github.com/stacksgov/residence-program)
 
 <img src="./docs/assets/images/stacks-foundation.png?s=50" width="250">

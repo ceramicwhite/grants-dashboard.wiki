@@ -65,7 +65,7 @@
 
 ### Does a project need to be open-source to receive grant funding?
 
-All code produced as part of a grant must be open-source as explained in the [Project Requirements](https://github.com/Ceramicwhite/grants-dashboard/blob/docs//docs/Project-Aplication-Guidelines.md/#project-requirements) section. It must also not rely on closed-source software for full functionality.
+All code produced as part of a grant must be open-source as explained in the [Project Requirements](https://github.com/Ceramicwhite/grants-dashboard/blob///docs/Project-Aplication-Guidelines.md/#project-requirements) section. It must also not rely on closed-source software for full functionality.
 
 > We prefer [Apache 2.0](https://www.apache.org/licenses/LICENSE-2.0.html), but [GPLv3](https://www.gnu.org/licenses/gpl-3.0.en.html[), [MIT](https://mit-license.org/) or Unlicensed are also acceptable.
 
@@ -87,7 +87,7 @@ Clarity contracts are human readable by design. The Stacks community and the Gra
 
 ### One of your grantees is using my code without respecting the terms of its license.
 
-Please email the Grants Team with all relevant information at [grants@stacks.org](https://github.com/Ceramicwhite/grants-dashboard/blob/docs/mailto:grants@stacks.org)
+Please email the Grants Team with all relevant information at [grants@stacks.org](https://github.com/Ceramicwhite/grants-dashboard/blob//mailto:grants@stacks.org)
 
 ### Does the Grants Team still host an office hours call?
 
@@ -115,7 +115,7 @@ No, all grantees must go through a Know-Your-Customer onboarding process on [Pas
 
 ### Can I submit a grant for an event sponsorship?
 
-We accept applications for putting on Stacks related events. Specifically for sponsorships of events. Please reach out to the events team first: [events@stacks.org](https://github.com/Ceramicwhite/grants-dashboard/blob/docs/mailto:events@stacks.org).
+We accept applications for putting on Stacks related events. Specifically for sponsorships of events. Please reach out to the events team first: [events@stacks.org](https://github.com/Ceramicwhite/grants-dashboard/blob//mailto:events@stacks.org).
 
 ### Can I submit a grant to fund my NFT project development?
 
@@ -131,11 +131,11 @@ Unless expressly agreed otherwise in writing by the Foundation, the grantee shal
 
 ### How long does the grant review process usually take?
 
-Please refer to [Application Review Phase Schedule](https://github.com/Ceramicwhite/grants-dashboard/blob/docs/./Process/#application-review-phase-schedule) for an up-to-date schedule of when application review will take place.
+Please refer to [Application Review Phase Schedule](https://github.com/Ceramicwhite/grants-dashboard/blob//./Process/#application-review-phase-schedule) for an up-to-date schedule of when application review will take place.
 
 ### Is there a general set of review criteria?
 
-Please consult the [Project Application Expectations](https://github.com/Ceramicwhite/grants-dashboard/blob/docs/./Project-Aplication-Guidelines/#project-application-expectations) section.
+Please consult the [Project Application Expectations](https://github.com/Ceramicwhite/grants-dashboard/blob//./Project-Aplication-Guidelines/#project-application-expectations) section.
 
 ### Why are other grant applications receiving feedback and/or approval before mine?
 
@@ -188,7 +188,7 @@ The STX funds can be sent to either a self-custodied wallet or to an exchange. <
 
 ### Can I change wallet addresses after I have finished onboarding?
 
-Only in rare cases where the grantee has lost access to the address specified on their application, will we work with them to change the address we hold on file. Please reach out to the [Payments Team](https://github.com/Ceramicwhite/grants-dashboard/blob/docs/mailto:payments@stacks.org) about changing your address prior to submitting your next milestone deliverable.
+Only in rare cases where the grantee has lost access to the address specified on their application, will we work with them to change the address we hold on file. Please reach out to the [Payments Team](https://github.com/Ceramicwhite/grants-dashboard/blob//mailto:payments@stacks.org) about changing your address prior to submitting your next milestone deliverable.
 
 ### The address I listed on my application was wrong and I did not receive my funds, can the Grants Team recover the STX for me and/or replace it?
 
