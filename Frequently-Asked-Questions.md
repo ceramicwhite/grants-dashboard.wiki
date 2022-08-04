@@ -71,7 +71,7 @@ All code produced as part of a grant must be open-source as explained in the [Pr
 
 ### Is there a typical funding range for a certain level of grant type?
 
-Please refer to [Grant Types](docs____Grant-Types!---omit-in-toc---) for information concerning the funding range for different grant tracks.
+Please refer to [Grant Types](docs____Grant-Types) for information concerning the funding range for different grant tracks.
 
 ### Can I list the Stacks Foundation as a partner?
 
