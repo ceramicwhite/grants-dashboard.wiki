@@ -10,7 +10,7 @@
 
 - [Introduction](#introduction)
   - [Funding Streams & Project Types](#funding-streams--project-types)
-- [Process](.__Project-Phases--Associated-Payments)
+- [Process](__Project-Phases--Associated-Payments)
   - [Project Phases & Associated Payments](https://github.com/Ceramicwhite/grants-dashboard/blob//./docs/Process.md/#project-phases--associated-payments)
     - [A. Application Review Phase](https://github.com/Ceramicwhite/grants-dashboard/wiki/Process.md#a-application-review-phase)
     - [B. Onboarding Phase](https://github.com/Ceramicwhite/grants-dashboard/wiki/Process#b-onboarding-phase)
