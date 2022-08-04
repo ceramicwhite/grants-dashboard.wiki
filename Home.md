@@ -8,37 +8,6 @@
 
 </br>
 
-- [Introduction](#introduction)
-  - [Funding Streams & Project Types](#funding-streams--project-types)
-- [Process](/docs/Process.md)
-  - [Project Phases & Associated Payments](/docs/Process.md#project-phases--associated-payments)
-    - [A. Application Review Phase](https://github.com/Ceramicwhite/grants-dashboard/wiki/Process.md#a-application-review-phase)
-    - [B. Onboarding Phase](https://github.com/Ceramicwhite/grants-dashboard/wiki/Process#b-onboarding-phase)
-    - [C. Milestone Deliverable Phase](https://github.com/Ceramicwhite/grants-dashboard/wiki/Process#c-milestone-deliverable-phase)
-    - [D. Final Deliverable Phase](https://github.com/Ceramicwhite/grants-dashboard/wiki/Process#d-final-deliverable-phase)
-  - [Application Review Phase Schedule](https://github.com/Ceramicwhite/grants-dashboard/wiki/Process#application-review-phase-schedule)
-  - [Payments](https://github.com/Ceramicwhite/grants-dashboard/wiki/Payments)
-    - [Payment Quantity, Milestone Quantity, & Payment Sizing](https://github.com/Ceramicwhite/grants-dashboard/wiki/Payments#payment-quantity-milestone-quantity--payment-sizing)
-    - [Payment Notes](https://github.com/Ceramicwhite/grants-dashboard/wiki/Payments#payment-notes)
-- [Project & Project Application Guidelines](https://github.com/Ceramicwhite/grants-dashboard/wiki/Project-Aplication-Guidelines#project--project-application-guidelines)
-  - [Project Requirements](https://github.com/Ceramicwhite/grants-dashboard/wiki/Project-Aplication-Guidelines#project-requirements)
-  - [Project Application Expectations](https://github.com/Ceramicwhite/grants-dashboard/wiki/Project-Aplication-Guidelines#project-application-expectations)
-  - [Project Application Suggestions](https://github.com/Ceramicwhite/grants-dashboard/wiki/Project-Aplication-Guidelines#project-application-suggestions)
-  - [Project Lead Responsiblities](https://github.com/Ceramicwhite/grants-dashboard/wiki/Project-Aplication-Guidelines#project-lead-responsiblities)
-- [Funding Stream Details](https://github.com/Ceramicwhite/grants-dashboard/wiki/Funding-Stream-Details#funding-stream-details)
-  - [Developer Grants](https://github.com/Ceramicwhite/grants-dashboard/wiki/Funding-Stream-Details#https://github.com/Ceramicwhite/grants-dashboard/wiki/grant-types)
-  - [Community Grants](https://github.com/Ceramicwhite/grants-dashboard/wiki/Funding-Stream-Details#community-grants)
-  - [Wishlist Grants](https://github.com/Ceramicwhite/grants-dashboard/wiki/Funding-Stream-Details#wishlist-grants)
-  - [Advanced Support](https://github.com/Ceramicwhite/grants-dashboard/wiki/Funding-Stream-Details#advanced-support)
-  - [Ecosystem Partner Grants](https://github.com/Ceramicwhite/grants-dashboard/wiki/Funding-Stream-Details#ecosystem-partner-grants)
-  - [Affiliated Organizations](https://github.com/Ceramicwhite/grants-dashboard/wiki/Funding-Stream-Details#affiliated-organizations)
-- [Frequently Asked Questions](https://github.com/Ceramicwhite/grants-dashboard/wiki/Frequently-Asked-Questions)
-- [Additional Resources](#additional-resources)
-  - [Stacks Project Launchpad](#stacks-project-launchpad)
-  - [Stacks Community](#stacks-community)
-
-</br>
-
 ## Introduction
 
 As part of our commitment to promoting a user-owned internet, The Stacks Foundation provides support for a comprehensive set of project types through a range of Funding Streams focused on funding software development and research efforts related to [Stacks](https://stacks.co) and [Bitcoin](https://bitcoin.org/bitcoin.pdf). Anyone is welcome to submit a project application. Projects funded through our programs are broad in scope, but our focus lies on strong **technical** projects that _add immediate and widespread value_ to the Stacks ecosystem. Projects are supported through grants, residencies, and other means of funding. Each Project Type belongs to a specific Funding Streams.
